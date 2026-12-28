@@ -1,0 +1,48 @@
+LICENCE DE FILTRE POE 2
+=======================
+Copyright (c) 2026 Plaidzmc. Tous droits réservés.
+
+En utilisant ce logiciel, tu acceptes ce qui suit.
+
+
+TU PEUX
+-------
+- Télécharger et utiliser le logiciel gratuitement.
+- Partager le lien de la page officielle :
+  https://github.com/Plaidgm/filtre-poe2
+- Le montrer en vidéo ou en stream, même si tu gagnes de l'argent
+  avec tes vidéos.
+- Utiliser et partager librement les filtres de loot (.filter) que
+  tu crées avec.
+
+
+SANS L'ACCORD ÉCRIT DE L'AUTEUR, TU NE PEUX PAS
+-----------------------------------------------
+- Modifier le logiciel, ni distribuer une version modifiée.
+- Remettre le fichier en ligne ailleurs que sur la page officielle.
+- Le vendre, le louer ou l'inclure dans une offre payante.
+- Le présenter comme ton travail, ou retirer le nom de l'auteur.
+- Décompiler le logiciel, reprendre son code ou ses images.
+
+Ces règles ne limitent pas les droits que la loi te donne et
+qu'une licence ne peut pas retirer.
+
+
+ÉLÉMENTS D'AUTRES PROJETS
+-------------------------
+Certains éléments viennent de projets libres. Ils gardent leur
+propre licence, écrite dans LICENCES.txt, et les interdictions
+ci-dessus ne s'appliquent pas à eux.
+
+
+SANS GARANTIE
+-------------
+Le logiciel est fourni tel quel, sans garantie, dans les limites
+permises par la loi. Les prix affichés sont des estimations.
+Ce logiciel n'est ni affilié à Grinding Gear Games, ni approuvé
+par eux. Path of Exile appartient à Grinding Gear Games.
+
+
+UNE QUESTION, UNE DEMANDE D'ACCORD ?
+------------------------------------
+Discord PoE débutant : https://discord.gg/gEgv25nM5x

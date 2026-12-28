@@ -32,11 +32,23 @@ Le pourcentage compare les statistiques. Ce n'est pas un calcul de dégâts comp
 
 ## Installation
 
-1. Télécharge le fichier `Filtre-PoE2-Windows-1.9.0.zip` et dézippe-le.
+1. Télécharge le fichier `Filtre-PoE2-Windows-1.9.1.zip` et dézippe-le.
 2. Double-clique sur `Filtre PoE2.exe`. Il n'y a rien à installer.
 3. Si Windows affiche « Windows a protégé votre ordinateur », c'est parce que le logiciel n'est pas signé : clique sur « Informations complémentaires », puis « Exécuter quand même ».
 
 Il faut Windows 10 ou 11 à jour. Pour l'overlay, mets le jeu en « Windowed Fullscreen ».
+
+## Vérifier que tu as le vrai logiciel
+
+Cette page est la **seule officielle**. Si tu as trouvé le logiciel ailleurs, ne le lance pas : il a pu être modifié.
+
+Chaque version a une empreinte (SHA-256), écrite dans ses notes. Pour la vérifier, ouvre PowerShell dans le dossier du zip et tape :
+
+```powershell
+Get-FileHash .\Filtre-PoE2-Windows-1.9.1.zip
+```
+
+Le code affiché doit être exactement le même que celui des notes.
 
 ## Bon à savoir
 
@@ -48,6 +60,10 @@ Il faut Windows 10 ou 11 à jour. Pour l'overlay, mets le jeu en « Windowed Ful
 ## Aide
 
 Discord PoE débutant : https://discord.gg/gEgv25nM5x
+
+## Licence
+
+© 2026 Plaidzmc. Tous droits réservés. Le logiciel est gratuit et tu peux partager le lien de cette page. Le modifier, le revendre ou le remettre en ligne ailleurs est interdit sans accord. Le détail est dans [LICENCE.txt](LICENCE.txt).
 
 ## Crédits
 
