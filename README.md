@@ -14,6 +14,7 @@ Logiciel Windows gratuit et en français pour Path of Exile 2, pensé pour les d
 - **Prix d'un objet** : `Ctrl + C` sur une monnaie, une essence ou un unique donne son prix estimé. Sur un équipement, un deuxième `Ctrl + C` permet de le chercher sur le site officiel.
 - **Filtre de loot en 3 étapes** : tu choisis ce que tu veux voir au sol, une couleur et un son, puis tu l'installes dans le jeu. Les listes d'objets précieux se remplissent avec les prix du marché. Tu peux aussi trier l'équipement par rareté et par tier.
 - **Overlay de farm** : une barre en haut de l'écran avec le temps de ta map, ce qu'elle t'a rapporté, le total de ta session et ton gain par heure. À côté, la liste de tes 6 objets les plus chers.
+- **Une barre qui ne gêne pas** : tu la déplaces où tu veux, horizontale ou verticale, tu choisis sa taille et sa transparence.
 - **Apparence** : six ambiances, et toutes les couleurs au choix.
 
 ## Comparer un équipement
@@ -32,7 +33,7 @@ Le pourcentage compare les statistiques. Ce n'est pas un calcul de dégâts comp
 
 ## Installation
 
-1. Télécharge le fichier `Filtre-PoE2-Windows-1.9.1.zip` et dézippe-le.
+1. Télécharge le fichier `Filtre-PoE2-Windows-1.10.0.zip` et dézippe-le.
 2. Double-clique sur `Filtre PoE2.exe`. Il n'y a rien à installer.
 3. Si Windows affiche « Windows a protégé votre ordinateur », c'est parce que le logiciel n'est pas signé : clique sur « Informations complémentaires », puis « Exécuter quand même ».
 
@@ -45,7 +46,7 @@ Cette page est la **seule officielle**. Si tu as trouvé le logiciel ailleurs, n
 Chaque version a une empreinte (SHA-256), écrite dans ses notes. Pour la vérifier, ouvre PowerShell dans le dossier du zip et tape :
 
 ```powershell
-Get-FileHash .\Filtre-PoE2-Windows-1.9.1.zip
+Get-FileHash .\Filtre-PoE2-Windows-1.10.0.zip
 ```
 
 Le code affiché doit être exactement le même que celui des notes.
